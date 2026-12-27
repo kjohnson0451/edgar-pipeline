@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "additionalDirectories": ["../edgar-docs"],
+    "deny": ["Edit(/manifests/**)"]
+  }
+}
